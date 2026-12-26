@@ -181,6 +181,9 @@ h2 {
   scroll-margin-top: 5rem;
 }
 
+/* am Handy ist die Kopfzeile mehrzeilig: Sprungziele tiefer ansetzen */
+@media (max-width: 760px) { h2 { scroll-margin-top: 11.5rem; } }
+
 h2::before { content: "//"; flex: 0 0 auto; color: var(--green); }
 h2:nth-of-type(4n + 2)::before { color: var(--cyan); }
 h2:nth-of-type(4n + 3)::before { color: var(--yellow); }

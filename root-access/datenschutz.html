@@ -7,6 +7,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'" />
   <title>Datenschutzerklärung — Root Access</title>
   <meta name="description" content="Datenschutzerklärung für die Mobile-App Root Access." />
+  <link rel="alternate" hreflang="de" href="https://rob-code.dev/root-access/datenschutz.html" />
+  <link rel="alternate" hreflang="en" href="https://rob-code.dev/root-access/en/privacy.html" />
   <link rel="icon" type="image/svg+xml" href="icon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -23,13 +25,14 @@
         <a class="pill pill--cyan active" href="datenschutz.html">Datenschutz</a>
         <a class="pill pill--purple" href="impressum.html">Impressum</a>
         <a class="pill pill--muted" href="https://rob-code.dev/">rob-code.dev</a>
+        <a class="pill pill--muted" href="en/privacy.html" lang="en" hreflang="en" aria-label="English (EN)">EN</a>
       </nav>
     </div>
   </header>
 
   <main id="inhalt">
     <h1>Datenschutzerklärung <span class="accent">Root Access</span></h1>
-    <span class="badge">Stand: 25.12.2026</span>
+    <span class="badge">Stand: 26.12.2026</span>
 
     <h2 id="verantwortlicher">1. Verantwortlicher</h2>
     <p>
@@ -85,15 +88,28 @@
     </p>
 
     <h3>4.1 Welche Daten verarbeitet werden</h3>
-    <p>Beim Laden und Anzeigen von Werbung verarbeitet Google unter anderem:</p>
+    <p>
+      Beim Laden und Anzeigen von Werbung sowie beim Einwilligungsdialog verarbeitet
+      Google unter anderem:
+    </p>
     <ul>
       <li>Geräteinformationen (z.&nbsp;B. Gerätemodell, Betriebssystemversion, Sprache),</li>
       <li>die <strong>Werbe-ID</strong> deines Geräts (Apple IDFA, nur mit deiner
         Zustimmung in Apples Tracking-Abfrage),</li>
       <li>die <strong>IP-Adresse</strong> (daraus abgeleitet: ungefährer Standort),</li>
       <li>Ereignisse zur Werbeauslieferung (z.&nbsp;B. ob eine Anzeige gesehen oder
-        angeklickt wurde) sowie Signale zur Betrugsprävention.</li>
+        angeklickt wurde) sowie Signale zur Betrugsprävention,</li>
+      <li><strong>Nutzungsereignisse</strong> (z.&nbsp;B. App-Start, Interaktionen,
+        angesehene Videos),</li>
+      <li><strong>Absturz-, Leistungs- und andere Diagnosedaten</strong> (z.&nbsp;B.
+        Absturzprotokolle, Startzeit der App, Hänger, Energieverbrauch).</li>
     </ul>
+    <p>
+      Google verwendet diese Daten, um Werbung auszuliefern und ihre Wirkung zu
+      messen, sowie zur Analyse, zur Fehlerdiagnose und zur Verbesserung seiner
+      Dienste. Dabei kann Google Daten auch mit anderen Unternehmen teilen, die
+      Werbung anzeigen.
+    </p>
 
     <h3>4.2 Einwilligung und Rechtsgrundlagen</h3>
     <p>
@@ -139,7 +155,9 @@
     <h2 id="keine-weitere-erhebung">5. Keine weitergehende Datenerhebung</h2>
     <p>
       Die App enthält <strong>keine eigenen Analyse- oder Tracking-Dienste</strong> (kein
-      Firebase Analytics, kein Crash-Reporting-SDK von uns). Unabhängig davon
+      Firebase Analytics, kein Crash-Reporting-SDK von uns). Das enthaltene
+      Werbe-SDK von Google erfasst jedoch selbst Nutzungs-, Absturz-, Leistungs- und
+      andere Diagnosedaten (siehe <a href="#werbung">Abschnitt 4.1</a>). Unabhängig davon
       kann Apple als Plattformbetreiber aggregierte Statistiken und
       Absturzberichte gemäß den eigenen Datenschutzbestimmungen und deinen
       Geräteeinstellungen erheben; darauf haben wir keinen Einfluss.
