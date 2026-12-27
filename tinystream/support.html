@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'" />
+  <title>Support — TinyStream</title>
+  <meta name="description" content="Hilfe zur App TinyStream: Jellyfin-Server verbinden, PIN vergessen, Offline-Videos, Bildschirmzeit und Kontakt." />
+  <link rel="canonical" href="https://rob-code.dev/tinystream/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="support.html">
+        <img src="icon.png" alt="" width="42" height="42" />
+        <span>TinyStream</span>
+      </a>
+      <nav class="site-nav" aria-label="Seiten">
+        <a class="pill active" href="support.html" aria-current="page">Support</a>
+        <a class="pill" href="datenschutz.html">Datenschutz</a>
+        <a class="pill" href="#impressum">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Hilfe zu TinyStream</h1>
+    <p>
+      TinyStream zeigt Kindern die Videos aus eurem eigenen Jellyfin-Server. Hier
+      findest du Antworten auf häufige Fragen. Ist deine nicht dabei, schreib uns:
+    </p>
+    <p><a class="btn" href="mailto:robertsittig1996@web.de?subject=TinyStream%20Support">E-Mail schreiben</a></p>
+
+    <h2 id="einrichten">Einrichten</h2>
+    <div class="faq">
+      <details>
+        <summary>Was brauche ich für TinyStream?</summary>
+        <ul>
+          <li>ein iPhone oder iPad mit iOS bzw. iPadOS 16.4 oder neuer,</li>
+          <li>einen eigenen <a href="https://jellyfin.org/">Jellyfin-Server</a> mit euren Videos (entwickelt für Version 10.10 und 10.11).</li>
+        </ul>
+        <p>
+          TinyStream liefert selbst keine Filme und Serien. Zum Ausprobieren gibt es
+          einen Demo-Modus ohne Server. Dafür brauchst du Internet.
+        </p>
+      </details>
+
+      <details>
+        <summary>Wie verbinde ich meinen Jellyfin-Server?</summary>
+        <ol>
+          <li>Tippe beim ersten Start auf <strong>Server einrichten</strong>.</li>
+          <li>Trag die Adresse ein, zum Beispiel <strong>192.168.1.50:8096</strong>, dazu Benutzername und Passwort.</li>
+          <li>Leg eine vierstellige Eltern-PIN fest.</li>
+        </ol>
+        <p>
+          Am besten legst du in Jellyfin einen eigenen Benutzer für das Kind an, der
+          nur die passenden Mediatheken sieht.
+        </p>
+      </details>
+
+      <details>
+        <summary>TinyStream findet den Server nicht. Was kann ich tun?</summary>
+        <ul>
+          <li>Prüfe, ob Gerät und Server im selben WLAN sind und Jellyfin läuft. Öffne die Adresse zum Test in Safari.</li>
+          <li>Erlaube den Zugriff auf das lokale Netzwerk: <strong>iOS-Einstellungen → Datenschutz &amp; Sicherheit → Lokales Netzwerk → TinyStream</strong>.</li>
+          <li>Vergiss die Portnummer nicht. Bei Jellyfin ist das meist <strong>8096</strong>.</li>
+          <li>Von unterwegs braucht dein Server eine <strong>https</strong>-Adresse. Unverschlüsselte Verbindungen lässt iOS nur im Heimnetz zu.</li>
+        </ul>
+      </details>
+    </div>
+
+    <h2 id="eltern">Elternbereich</h2>
+    <div class="faq">
+      <details>
+        <summary>Wie komme ich in den Elternbereich?</summary>
+        <p>
+          Tippe auf der Startseite auf <strong>Eltern</strong> und gib deine PIN ein.
+          Nach fünf falschen Eingaben ist die Eingabe 30 Sekunden gesperrt.
+        </p>
+      </details>
+
+      <details>
+        <summary>Ich habe die Eltern-PIN vergessen.</summary>
+        <p>
+          Lösch die App und installiere sie neu. Beim Einrichten legst du dann eine
+          neue PIN fest. Profile, Verlauf, Freigaben und gespeicherte Videos gehen
+          dabei verloren. Die Videos auf deinem Server bleiben unberührt.
+        </p>
+        <p>
+          Wir können die PIN nicht wiederherstellen, denn sie liegt nur auf deinem Gerät.
+        </p>
+      </details>
+
+      <details>
+        <summary>Wie blende ich einzelne Videos oder Ordner aus?</summary>
+        <p>
+          Im Elternbereich unter <strong>Inhalte freigeben</strong>. Ein ausgeblendeter
+          Ordner verschwindet mit allem, was darin liegt. Am Anfang ist alles sichtbar,
+          was der Jellyfin-Benutzer sehen darf. Unter <strong>Einstellungen → Neue
+          Inhalte</strong> legst du fest, ob neue Ordner sofort erscheinen oder erst nach
+          deiner Freigabe.
+        </p>
+      </details>
+
+      <details>
+        <summary>Wie begrenze ich die Zeit?</summary>
+        <p>
+          Unter <strong>Einstellungen</strong> stellst du ein Tageslimit von 15 bis 90
+          Minuten und eine Schlafenszeit ein. Gezählt wird nur, solange ein Video
+          läuft. Jedes Kinderprofil hat seine eigene Zeit. Extra-Zeit gibst du unter
+          <strong>Kinder</strong>: Profil öffnen, dann <strong>Heutige Zeit zurücksetzen</strong>.
+        </p>
+        <p>
+          Tipp: Schalte bei einem Tageslimit das Wechseln der Profile im Kinderbereich
+          ab. Den Schalter findest du ebenfalls unter <strong>Kinder</strong>.
+        </p>
+      </details>
+    </div>
+
+    <h2 id="videos">Videos</h2>
+    <div class="faq">
+      <details>
+        <summary>Wie speichere ich Videos für unterwegs?</summary>
+        <p>
+          Im Elternbereich unter <strong>Offline verwalten</strong> wählst du einzelne
+          Videos oder ganze Ordner aus. Es geht auch direkt beim laufenden
+          Video: Tippe in die Bildmitte, dann auf den Speichern-Knopf und gib deine
+          PIN ein. Gespeicherte Videos liegen danach auch
+          ohne Internet im gewohnten Ordner.
+        </p>
+      </details>
+
+      <details>
+        <summary>Ein Download startet nicht oder bricht ab.</summary>
+        <ul>
+          <li>Ab Werk lädt TinyStream nur im WLAN. Das änderst du unter <strong>Einstellungen → Offline speichern</strong>.</li>
+          <li>Während ein Video läuft, pausieren Downloads. Auch das lässt sich dort ändern.</li>
+          <li>Prüfe den freien Speicherplatz. Ein Film braucht oft ein bis zwei Gigabyte.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Ein Video startet nicht oder ruckelt.</summary>
+        <p>
+          Manche Formate kann das iPhone nicht direkt abspielen. Dann wandelt dein
+          Jellyfin-Server sie um, was auf schwächeren Servern dauern kann. Am
+          besten laufen MP4-Dateien mit H.264 und AAC. Prüfe auch, ob das Video in der
+          Jellyfin-App oder im Browser läuft.
+        </p>
+      </details>
+
+      <details>
+        <summary>Neue Videos erscheinen nicht.</summary>
+        <p>
+          Tippe im Elternbereich auf <strong>Mediathek neu einlesen</strong>. Steht
+          „Neue Inhalte“ auf „Erst prüfen“, musst du neue Videos unter
+          <strong>Inhalte freigeben</strong> erst einblenden.
+        </p>
+      </details>
+    </div>
+
+    <h2 id="daten">Daten und Kosten</h2>
+    <div class="faq">
+      <details>
+        <summary>Was kostet TinyStream?</summary>
+        <p>Nichts. Es gibt keine Werbung, keine In-App-Käufe und kein Abo.</p>
+      </details>
+
+      <details>
+        <summary>Wie lösche ich alle Daten?</summary>
+        <p>
+          Im Elternbereich unter <strong>Einstellungen → Alles zurücksetzen</strong>. Danach
+          startet die App wie beim ersten Mal. Ein Konto bei uns gibt es nicht. Mehr dazu
+          steht in der <a href="datenschutz.html#loeschen">Datenschutzerklärung</a>.
+        </p>
+      </details>
+
+      <details>
+        <summary>Woher kommen die Demo-Videos?</summary>
+        <p>
+          Von öffentlichen Testservern. Darunter sind Ausschnitte aus
+          „Big Buck Bunny“ (© 2008 Blender Foundation,
+          <a href="https://peach.blender.org/">peach.blender.org</a>) unter
+          <a href="https://creativecommons.org/licenses/by/3.0/deed.de">CC BY 3.0</a>.
+          Die Titel in der Demo sind erfunden und passen nicht zum Inhalt.
+        </p>
+      </details>
+    </div>
+
+    <h2 id="kontakt">Kontakt</h2>
+    <div class="card">
+      <p>
+        Schreib uns an
+        <a href="mailto:robertsittig1996@web.de?subject=TinyStream%20Support">robertsittig1996@web.de</a>.
+        Wir antworten in der Regel innerhalb weniger Tage. Hilfreich sind:
+      </p>
+      <ul>
+        <li>dein Gerät und die iOS-Version,</li>
+        <li>die Version deines Jellyfin-Servers,</li>
+        <li>was passiert ist, gerne mit Screenshot.</li>
+      </ul>
+      <p>Bitte schick uns keine Passwörter und keine Zugangsdaten zu deinem Server.</p>
+    </div>
+
+    <h2 id="impressum">Impressum</h2>
+    <p>Angaben gemäß § 5 DDG, auch für den Auftritt der App im Apple App Store:</p>
+    <address>
+      Robert Sittig<br />
+      Kirschberg 20<br />
+      06846 Dessau<br />
+      Deutschland<br />
+      E-Mail: <a href="mailto:robertsittig1996@web.de">robertsittig1996@web.de</a>
+    </address>
+    <p>
+      Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Robert Sittig, Anschrift
+      wie oben.
+    </p>
+    <p>
+      Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+      Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
+    </p>
+    <p>
+      TinyStream ist ein unabhängiges Projekt und steht in keiner Verbindung zum
+      Jellyfin-Projekt. Alle genannten Marken gehören ihren jeweiligen Inhabern.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 Robert Sittig
+    <span class="sep">·</span> <a href="support.html">Support</a>
+    <span class="sep">·</span> <a href="datenschutz.html">Datenschutz</a>
+    <span class="sep">·</span> <a href="#impressum">Impressum</a>
+    <span class="sep">·</span> <a href="https://rob-code.dev/">rob-code.dev</a>
+  </footer>
+
+</body>
+</html>
